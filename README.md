@@ -125,6 +125,25 @@ The security plan addresses several measures intended to protect sensitive clini
 - Input validation.
 - Threat modeling and misuse cases.
 
+## System Diagrams
+
+The following diagrams illustrate the system's use cases, class structure, and overall architecture.
+
+### Use Case 1 – Schedule an Appointment
+![Use Case 1 - Schedule an Appointment](diagrams/use-case-1-schedule-appointment.png)
+
+### Use Case 2 – Doctor Views Their Schedule
+![Use Case 2 - Doctor Views Their Schedule](diagrams/use-case-2-doctor-schedule.png)
+
+### Use Case 3 – Admin Adds a New Patient
+![Use Case 3 - Admin Adds a New Patient](diagrams/use-case-3-admin-adds-patient.png)
+
+### Class Diagram
+![Class Diagram](diagrams/class-diagram.png)
+
+### Architectural Context Diagram
+![Architectural Context Diagram](diagrams/architectural-context-diagram.png)
+
 ## Repository Structure
 
 ```text
