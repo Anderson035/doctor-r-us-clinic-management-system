@@ -184,3 +184,16 @@ doctor-r-us-clinic-management-system/
 This project was completed as part of a college Software Engineering course. It provided experience with software development methodologies, requirements engineering, use-case modeling, architectural design, security planning, and software testing strategies.
 
 **Important:** This repository documents the original academic system design. It does not represent a fully implemented or deployed clinic management application.
+
+## Project Limitations and Future Improvements
+
+This project focused on the planning, analysis, and design of a proposed clinic management system. The system was not developed into a fully functional application during the project.
+
+Potential future improvements include:
+
+- Developing a functional application with a user-friendly interface.
+- Implementing a centralized database for patient and appointment information.
+- Integrating secure authentication and role-based access control.
+- Adding automated appointment reminders and notifications.
+- Developing reporting features for clinic administrators.
+- Conducting additional usability, performance, and security testing.
